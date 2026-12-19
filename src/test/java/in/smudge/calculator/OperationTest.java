@@ -18,12 +18,12 @@ public class OperationTest {
 
     @Test
     void subtraction () {
-        assertEquals(2.0, new Addition().doOps(3, 2), 0.0001);
+        assertEquals(2.0, new Subtraction().doOps(3, 2), 0.0001);
     }
 
     @Test
     void multiply () {
-        assertEquals(49, new Addition().doOps(7, 7), 0.0001);
+        assertEquals(49, new Multiply().doOps(7, 7), 0.0001);
     }
 
     @Test
